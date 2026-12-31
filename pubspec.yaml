@@ -1,0 +1,29 @@
+name: untitled3
+description: "Sign Vision - Learn ASL with interactive tracing and practice."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  appwrite: ^28.0.0
+  shared_preferences: ^2.2.2
+  percent_indicator: ^4.2.3
+  cupertino_icons: ^1.0.8
+  camera: ^0.12.2
+  hand_landmarker: ^3.1.0
+  video_player: ^2.9.2
+  path_provider: ^2.1.5
+  flutter_animate: ^4.5.2
+  lottie: ^3.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

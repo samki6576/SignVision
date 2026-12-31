@@ -1,0 +1,98 @@
+import 'package:untitled3/models/quiz_models.dart';
+
+class DefaultQuizData {
+  static List<QuizQuestion> getQuizQuestions() {
+    return const [
+      QuizQuestion(
+        id: 'q1',
+        questionText: 'Identify the ASL letter sign shown:',
+        targetSign: 'A',
+        mode: QuizMode.recognition,
+        options: ['Letter A', 'Letter S', 'Letter T', 'Letter M'],
+        correctIndex: 0,
+        explanation: 'Letter A is formed with a closed fist and thumb resting along the side of the index finger.',
+      ),
+      QuizQuestion(
+        id: 'q2',
+        questionText: 'Identify the ASL letter sign shown:',
+        targetSign: 'B',
+        mode: QuizMode.recognition,
+        options: ['Letter D', 'Letter B', 'Letter C', 'Letter F'],
+        correctIndex: 1,
+        explanation: 'Letter B is formed with 4 straight upright fingers and thumb tucked across palm.',
+      ),
+      QuizQuestion(
+        id: 'q3',
+        questionText: 'Identify the ASL letter sign shown:',
+        targetSign: 'C',
+        mode: QuizMode.recognition,
+        options: ['Letter O', 'Letter G', 'Letter C', 'Letter E'],
+        correctIndex: 2,
+        explanation: 'Letter C forms a curved arc with fingers and thumb facing right.',
+      ),
+      QuizQuestion(
+        id: 'q4',
+        questionText: 'Identify the ASL letter sign shown:',
+        targetSign: 'D',
+        mode: QuizMode.recognition,
+        options: ['Letter D', 'Letter I', 'Letter L', 'Letter Z'],
+        correctIndex: 0,
+        explanation: 'Letter D features index finger pointing straight up while other fingers touch thumb.',
+      ),
+      QuizQuestion(
+        id: 'q5',
+        questionText: 'Identify the ASL letter sign shown:',
+        targetSign: 'E',
+        mode: QuizMode.recognition,
+        options: ['Letter S', 'Letter A', 'Letter M', 'Letter E'],
+        correctIndex: 3,
+        explanation: 'Letter E has curled fingertips pressed tightly against thumb underneath.',
+      ),
+      QuizQuestion(
+        id: 'q6',
+        questionText: 'Fingerspell the target word:',
+        targetSign: 'DAN',
+        mode: QuizMode.spelling,
+        options: ['DAN', 'DON', 'DAY', 'DEN'],
+        correctIndex: 0,
+        explanation: 'Fingerspelling D - A - N requires continuous letter transitions.',
+      ),
+      QuizQuestion(
+        id: 'q7',
+        questionText: 'Identify the ASL letter sign shown:',
+        targetSign: 'L',
+        mode: QuizMode.recognition,
+        options: ['Letter L', 'Letter V', 'Letter Y', 'Letter K'],
+        correctIndex: 0,
+        explanation: 'Letter L extends index finger straight up and thumb out horizontally.',
+      ),
+      QuizQuestion(
+        id: 'q8',
+        questionText: 'Identify the ASL letter sign shown:',
+        targetSign: 'V',
+        mode: QuizMode.recognition,
+        options: ['Letter U', 'Letter V', 'Letter W', 'Letter R'],
+        correctIndex: 1,
+        explanation: 'Letter V extends index and middle fingers upward in a spread V shape.',
+      ),
+      QuizQuestion(
+        id: 'q9',
+        questionText: 'Identify the ASL letter sign shown:',
+        targetSign: 'Y',
+        mode: QuizMode.recognition,
+        options: ['Letter I', 'Letter J', 'Letter Y', 'Letter L'],
+        correctIndex: 2,
+        explanation: 'Letter Y extends thumb and pinky outwards while middle 3 fingers curl in.',
+      ),
+      QuizQuestion(
+        id: 'q10',
+        questionText: 'Fingerspell the target word:',
+        targetSign: 'HI',
+        mode: QuizMode.spelling,
+        options: ['HI', 'HE', 'HO', 'HA'],
+        correctIndex: 0,
+        explanation: 'Fingerspelling H - I.',
+      ),
+    ];
+  }
+}
